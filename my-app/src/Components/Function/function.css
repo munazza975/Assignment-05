@@ -1,0 +1,52 @@
+.function-section {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.function-container {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.function-image {
+  flex: 1;
+}
+
+.function-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.function-content {
+  flex: 1;
+}
+
+.function-heading {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.function-text {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .function-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .function-heading {
+    font-size: 1.5rem;
+  }
+}

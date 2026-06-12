@@ -1,0 +1,52 @@
+.shark-section {
+  width: 100%;
+  background-color: #000;
+  padding: 0;
+}
+
+.shark-images {
+  display: flex;
+  width: 100%;
+  gap: 0;
+}
+
+.shark-image {
+  width: 50%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.shark-title {
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 3rem 0;
+  letter-spacing: 2px;
+  padding: 0 1rem;
+}
+
+@media (max-width: 768px) {
+  .shark-images {
+    flex-direction: column;
+  }
+  
+  .shark-image {
+    width: 100%;
+  }
+  
+  .shark-title {
+    font-size: 1.8rem;
+    margin: 2rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .shark-title {
+    font-size: 1.4rem;
+    margin: 1.5rem 0;
+    letter-spacing: 1px;
+  }
+}

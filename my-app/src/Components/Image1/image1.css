@@ -1,0 +1,23 @@
+.image1-section {
+  background-color: #000;
+  width: 100%;
+  text-align: center;
+  padding: 48px 0 0;
+}
+
+.image1-heading {
+  color: #fff;
+  font-weight: 600;
+  font-size: clamp(0.85rem, 2vw, 1.2rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 auto 32px;
+  max-width: 800px;
+  padding: 0 16px;
+}
+
+.image1-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
